@@ -97,7 +97,7 @@ similar defect.") :emergency))
 (declare-function Man-getpage-in-background "man" (topic))
 
 (defvar Man-notify-method)
-(defvar pp-default-function) ; since Emacs 29.1
+(defvar pp-default-function) ; since Emacs 30.1
 
 (define-obsolete-variable-alias
   'transient-show-popup
