@@ -649,7 +649,7 @@ all packages, so you might want to only change the value of individual
 menus.
 
 To control which commands are shown for some menu, invoke it as usual,
-and then press \\<transient--docstr-hint-2>\\[transient-set-level]. \
+and then press \\<transient--docstr-hint-2>\\[transient-set-level].  \
 You will be guided through the process.  This
 allows you to change the level of the menu itself, and/or the levels
 of individual suffix commands for even finer control.
