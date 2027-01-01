@@ -1,12 +1,12 @@
 ;;; transient.el --- Transient commands  -*- lexical-binding:t -*-
 
-;; Copyright (C) 2018-2026 Free Software Foundation, Inc.
+;; Copyright (C) 2018-2027 Free Software Foundation, Inc.
 
 ;; Author: Jonas Bernoulli <emacs.transient@jonas.bernoulli.dev>
 ;; Homepage: https://github.com/magit/transient
 ;; Keywords: extensions
 
-;; Package-Version: 0.13.9
+;; Package-Version: 0.14.0
 ;; Package-Requires: (
 ;;     (emacs   "29.1")
 ;;     (compat  "31.1")
@@ -44,7 +44,7 @@
 
 ;;; Code:
 
-(defconst transient-version "0.13.9")
+(defconst transient-version "0.14.0")
 
 (require 'cl-lib)
 (require 'compat)
