@@ -2545,8 +2545,9 @@ of the corresponding object."
        (when (and (not (eq key ?\e))
                   (listp def)
                   (keymapp def))
-         (define-key topmap (vconcat transient--redisplay-key (list key))
-           #'transient-update)))
+         (define-key topmap
+                     (vconcat transient--redisplay-key (list key))
+                     #'transient-update)))
      (if transient--redisplay-key
          (let ((key (vconcat transient--redisplay-key)))
            (or (lookup-key transient--transient-map key)
@@ -4959,7 +4960,8 @@ as a button."
           (cond
             ((member (take len seq)
                      (list transient--redisplay-key
-                           (thread-last transient--redisplay-key
+                           (thread-last
+                             transient--redisplay-key
                              (cl-substitute ?- 'kp-subtract)
                              (cl-substitute ?= 'kp-equal)
                              (cl-substitute ?+ 'kp-add))))
